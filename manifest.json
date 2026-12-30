@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "z1k01ff.sysmon",
+  "name": "System Load",
+  "version": "3.0.0",
+  "author": "z1k01ff",
+  "license": "MIT",
+  "description": "CPU, RAM, video memory and disk of this computer and of your other machines over ssh",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "SysMon.qml" },
+  "barWidget": {
+    "displayName": "System Load",
+    "description": "CPU, RAM, video memory and disk of this computer and of your other machines over ssh",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
